@@ -1,6 +1,10 @@
 <!-- SPDX-License-Identifier: MIT -->
 # huc6280-python
 
+> **Lineage:** 6502-python (its frame) → **huc6280-python** → huc6280-rust → huc6280-rust-fast ·
+> pcengine-python pins it · fixes start in huc6280-python and flow down by merges ·
+> [family charter](https://github.com/alewman/emulator-lineage/blob/main/docs/charter.md)
+
 A readable, pure-Python **Hudson Soft HuC6280** CPU core: the 8-bit
 processor of the PC Engine, TurboGrafx-16, SuperGrafx and the CD-ROM systems, a
 CMOS 6502-family core with a 21-bit memory mapper (eight 8 KB mapping registers),
@@ -16,7 +20,8 @@ cycle one bus callback (`read_byte`, `write_byte`, `idle(address | None)`), the 
 mapper in the core, interrupt lines on the frame's `IRQ_LINE`, one `step()` per block
 transfer. It subclasses [6502-python](https://github.com/alewman/6502-python)'s frame (pinned
 by commit, never copied) as `65816-python` does. Passing, by rung
-([docs/validation.md](docs/validation.md)):
+([docs/validation.md](docs/validation.md); each with its command, count and date in
+[docs/status.md](docs/status.md)):
 
 - 0: the opcode map against Hudson's software manual (234 opcodes);
 - 1: SingleStepTests `huc6280`, 640,000 of 640,000 cases (emulator tier, masks counted; exact with
