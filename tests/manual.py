@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Hudson's HuC6280 Software Manual, instruction by instruction: manufacturer tier.
 
 Typed from the manual's own instruction pages (``reference/docs/

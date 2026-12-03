@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Translate Klaus Dormann's 65C02 extended opcodes test (as65 syntax) to ca65, relocated.
 
     python -I scripts/dormann_to_ca65.py OUT_DIR       # writes test.s and test.cfg

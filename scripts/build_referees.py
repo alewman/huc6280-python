@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Build the referee material from what scripts/fetch_references.py fetched.
 
 Everything lands under reference/build/ (gitignored); nothing needs sudo. Each

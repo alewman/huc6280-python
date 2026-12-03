@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 2: Klaus Dormann's 65C02 extended opcodes test, relocated, run on the core.
 
 ``scripts/dormann_to_ca65.py`` rewrites the source (as65 syntax, GPL-3.0, research tier for this

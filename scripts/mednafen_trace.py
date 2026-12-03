@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Record Mednafen 1.32.1's per-instruction HuC6280 trace of a HuCard (rung 4b).
 
     python -I scripts/build_mednafen.py                       # once (emu-tools-gpl2's build)

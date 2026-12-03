@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Side-effect-free structured disassembly for the HuC6280.
 
 The decode table is built from the opcode map the core executes

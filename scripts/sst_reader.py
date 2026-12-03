@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Read SingleStepTests ``huc6280`` (reference/src/huc6280/v1/XX.json.bin) without converting it.
 
 The binary layout is described by the corpus's own transcode_json.py (read it

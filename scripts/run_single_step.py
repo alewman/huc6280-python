@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Run every SingleStepTests huc6280 case through the core, a process per opcode.
 
     python -I scripts/run_single_step.py [--jobs 24] [--limit N] [--json out.json]

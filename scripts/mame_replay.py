@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Replay a MAME trace through the core and print where they differ (rung 4).
 
     python -I scripts/mame_trace.py game.pce --io --seconds 2 [--driver tg16]

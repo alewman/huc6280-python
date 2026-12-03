@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Readability contract for the instruction core, enforced the way correctness is.
 
 Following 65816-python's, 6502-python's and z80-python's tests/test_readability.py:

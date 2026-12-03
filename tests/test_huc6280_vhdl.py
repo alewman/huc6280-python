@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 5: srg320's HUC6280_CPU under GHDL agrees with the core on what is written and read.
 
 The HDL is emulator tier (hand-written, FPGA-proven; docs/validation.md), a third opinion. What the

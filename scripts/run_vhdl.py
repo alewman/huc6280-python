@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 5: run SingleStepTests cases through srg320's HUC6280_CPU under GHDL.
 
     python -I scripts/build_referees.py huc6280-tb --oss DIR    # once: the testbench

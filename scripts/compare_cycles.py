@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Compare per-opcode base cycle counts across the pinned sources.
 
     python -I scripts/compare_cycles.py            # opcodes where any two disagree

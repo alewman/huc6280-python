@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 0: the core's opcode map is Hudson's software manual's (SW, tests/manual.py).
 
 ``tests/manual.py`` transcribes the manual's instruction pages; every opcode

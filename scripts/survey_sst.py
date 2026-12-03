@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Survey the SingleStepTests huc6280 corpus: cycle counts and bus shapes per opcode.
 
     python -I scripts/survey_sst.py            # one line per opcode

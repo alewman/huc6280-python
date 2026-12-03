@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Read per-opcode bytes and cycles out of Hudson's software manual and compare them.
 
     python -I scripts/manual_table.py            # disagreements and what could not be read

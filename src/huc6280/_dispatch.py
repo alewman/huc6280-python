@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The opcode map: handler, addressing mode, mnemonic, operand form and base cycles.
 
 One row per opcode, all 256: the 234 defined opcodes and the 22 undefined

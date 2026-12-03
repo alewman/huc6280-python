@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Shifts, rotates, INC and DEC, on the accumulator and on memory: ASL LSR ROL ROR INC DEC.
 
 The accumulator forms are two cycles; the memory forms read, spend an internal

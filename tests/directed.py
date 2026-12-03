@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """A flat 2 MB host for the directed tests (rung 3): record every cycle, no hardware.
 
 The default map puts work RAM (physical ``$1F0000``) behind MPR1, so zero page and

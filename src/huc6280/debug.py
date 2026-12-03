@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Execution control and structured debugging records for the HuC6280.
 
 6502-python's :class:`~sixfiveohtwo.debug.DebugSession` and

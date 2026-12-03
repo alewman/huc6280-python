@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Deterministic boundary traces of the HuC6280: write, read and compare them.
 
 6502-python's trace functions (its docs/trace-schema.md, version 1) with this core's record

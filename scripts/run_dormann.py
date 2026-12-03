@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 2: build and run Dormann's 65C02 extended opcodes test on the core.
 
     python -I scripts/run_dormann.py [--limit N]

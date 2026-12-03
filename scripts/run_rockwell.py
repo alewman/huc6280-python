@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Run every SingleStepTests rockwell65c02 case of a shared opcode through the core.
 
     python -I scripts/run_rockwell.py [--jobs 24] [--limit N] [--json out.json]

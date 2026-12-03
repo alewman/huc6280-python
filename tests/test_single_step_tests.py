@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 1: SingleStepTests huc6280, every file, a sample in the quick loop and all of it under -m slow.
 
 The readings and masks (B, the ST0-ST2 write cycle, truncated block transfers, TMA

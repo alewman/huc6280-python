@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Print the HuC6280 opcode map as the pinned emulators agree on it.
 
     python -I scripts/opcode_map.py            # one line per opcode

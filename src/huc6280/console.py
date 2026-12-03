@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Portable command debugger for the HuC6280.
 
 6502-python's :class:`~sixfiveohtwo.console.CommandDebugger` with this core's registers,

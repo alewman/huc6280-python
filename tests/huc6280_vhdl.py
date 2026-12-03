@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 5: srg320's HUC6280_CPU VHDL, run under GHDL on SingleStepTests initial states.
 
 ``tests/huc6280_vhdl/tb_huc6280.vhd`` loads each case by running a loader program

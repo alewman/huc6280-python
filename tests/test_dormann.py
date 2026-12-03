@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 2: Dormann's 65C02 extended opcodes test, relocated, passes on the core.
 
 The program is the research-tier judge (self-checking; written for the 65C02, not this chip). Three

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Run SingleStepTests huc6280 cases (Mesen-generated; emulator tier) through the core.
 
 Each case gives an initial state (A X Y S P PC, the eight MPRs, sparse RAM over

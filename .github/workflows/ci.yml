@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 name: CI
 
 # Kept small on purpose: one interpreter, the tests that need no fetched

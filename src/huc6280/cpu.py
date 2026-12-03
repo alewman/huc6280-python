@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The public HuC6280 CPU class.
 
 The host owns memory and every device: it passes ``read_byte(address)``,

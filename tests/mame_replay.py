@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 4: replay MAME 0.285's trace of a real game through the core.
 
 ``scripts/mame_trace.py GAME --io`` leaves an ``error.log`` holding one line per instruction,

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 1b: SingleStepTests 65x02 `rockwell65c02`, semantic only (emulator tier, a detector).
 
 The Rockwell 65C02 is the HuC6280's closest relative among the corpora (it has the bit

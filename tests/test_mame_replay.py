@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 4: the first part of each recorded MAME trace replays with no register divergence.
 
 ``scripts/mame_trace.py GAME --io`` makes the traces (tests/mame_traces/, gitignored; docs/
