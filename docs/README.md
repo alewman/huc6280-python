@@ -1,6 +1,8 @@
+<!-- SPDX-License-Identifier: MIT -->
 # Documents
 
-Read in this order.
+Read in this order. The first seven rows were written while the core was planned and built
+(2026-10-23 and 24) and carry later results; the rows after them are the current record.
 
 | Document | What it holds |
 | --- | --- |
@@ -10,7 +12,11 @@ Read in this order.
 | [validation.md](validation.md) | Every oracle by tier with pins, what does not exist, the rung plan, what no judge decides, the minimal harness |
 | [mednafen-oracle.md](mednafen-oracle.md) | The patched, built Mednafen 1.32.1 as a second emulator referee: recipe, traps, six-game replay and its votes on the C-entries |
 | [mame-oracle.md](mame-oracle.md) | The verified MAME 0.285 recipe, the working read tap (watchpoints do not), `tg16` for US games, the screen-capture workaround, what MAME does |
-| [handoff-brief.md](handoff-brief.md) | The task for the build session: what 6502-python gives and must gain, the core boundary, the bus contract, layout, rungs, tooling, and **Open decisions for Aubrey** |
+| [handoff-brief.md](handoff-brief.md) | History: the task for the build session: what 6502-python gives and must gain, the core boundary, the bus contract, layout, rungs, tooling, and its open decisions with their answers |
+| [status.md](status.md) | Every check with its command, count, commit and date; what has not been rerun; what is upstream, downstream and owed |
+| [provenance.md](provenance.md) | Where each part came from, the licence of each source, the audit's verdicts |
+| [restart.md](restart.md) | The clean rewrite of 2026-11-19: its rules, what was replaced, the results before and after, what is open |
+| [tools.md](tools.md) | What the scripts fetch, and what each script does |
 
 Build findings (2026-10-24) are in [undocumented-behavior.md](undocumented-behavior.md) (U23, U24, C12-C15) and the rung rows of [validation.md](validation.md).
 
@@ -39,6 +45,7 @@ Build findings (2026-10-24) are in [undocumented-behavior.md](undocumented-behav
 7. **The MiSTer timing captures look like SignalTap of the FPGA core**, not a
    console: provenance is unstated, so they are emulator tier.
 
-[issues/](issues/) holds the four issues the board raised on the core (0001-0004), each with its
-evidence and outcome. Paths under `/data/emu/` and `~/.local/opt/` in these documents are the
-author's machine: read them as "your checkout" and "your ROM directory".
+[issues/](issues/) holds the four issues the board raised on the core (0001-0004) and the one
+the Rust transcription raised (0005), each with its evidence and outcome. Absolute and home
+directory paths in the older documents here are the author's machine: read them as "your
+checkout" and "your ROM directory".

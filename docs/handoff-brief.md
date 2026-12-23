@@ -1,9 +1,10 @@
+<!-- SPDX-License-Identifier: MIT -->
 # Handoff: build `huc6280-python`, the PC Engine's CPU core
 
-> **A historical document.** This is the brief the core was built from (2026-10-23), kept as
-> written, with the decisions and the build's outcome appended at the end. The core is built and
-> released; for what it is now read the [README](../README.md) and [validation.md](validation.md).
-> Paths under `/data/emu/` are the author's machine.
+> **History.** This is the brief the core was built from (2026-10-23), kept as it was written,
+> with the decisions and the build's outcome appended at the end. The current state is in the
+> [README](../README.md), [status.md](status.md) and [validation.md](validation.md); where they
+> differ from this page, they are right. Absolute paths below are the author's machine.
 
 ## Context you are inheriting
 
