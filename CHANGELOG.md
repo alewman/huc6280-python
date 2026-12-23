@@ -1,9 +1,11 @@
 <!-- SPDX-License-Identifier: MIT -->
 # Changelog
 
-Releases are git tags; install one with
-`pip install "huc6280-python @ git+https://github.com/alewman/huc6280-python@v0.4.0"`.
-The package is not on PyPI (it depends on 6502-python by git commit).
+Releases were git tags until the history reset of 2026-11-21, which removed them: the public
+repository has no tags as of 2026-12-22, so install from a clone or by commit, for example
+`pip install "huc6280-python @ git+https://github.com/alewman/huc6280-python@03d1247660aeb50086240abd88ee2cb4b90f5d4e"`
+(the commit pcengine-python depends on). The package is not on PyPI (it depends on 6502-python by
+git commit).
 
 ## Unreleased
 

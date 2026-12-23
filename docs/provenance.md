@@ -177,3 +177,22 @@ source is still reading it (restart.md rule 1). They now stop with a message whe
 absent; the tables they printed on 2026-10-23 (docs/timing.md) are kept as recorded and marked.
 Re-establishing them from Hudson's manual, MAME's BSD-3 `h6280.cpp` and SingleStepTests, or
 retiring the scripts, is Aubrey's call.
+
+## Note of 2026-12-22 (documentation pass): what the sections above say that is no longer so
+
+The audit text above is kept as written. Read it with these facts, each checked on 2026-12-22
+at `b7ec1b2`:
+
+- **"History" describes the history before the reset.** On 2026-11-21 the history was reset to
+  one commit, `5cff9e8` ([restart.md](restart.md), [status.md](status.md)). The commits and tags
+  that section names (`929c9f7`..`9ea9415`, `v0.1.0` to `v0.3.0`, `265df88`) are on no branch of
+  this repository, and the public repository has no tags (`git ls-remote --tags origin` prints
+  nothing). Every commit since the reset is authored `alewman`.
+- **"Local `main` is two commits ahead"** was the state on 2026-11-13. On 2026-12-22 local
+  `main` is one commit ahead of the public repository: `b7ec1b2` (status.md).
+- **The pins of the Rust transcription and the board** named there are superseded: huc6280-rust
+  follows `684ec86` and pcengine-python depends on `03d1247` (status.md).
+- **SPDX headers**: every file under `src/`, `tests/`, `scripts/` and `validation/` has carried
+  `SPDX-License-Identifier: MIT` since `bee3eca` (2026-12-02).
+- The tools and trees the tables place under `tools/`, `tests/huc6280_vhdl/` and
+  `validation/vanish_probe.py` are outside the repository, at the paths the rows themselves give.

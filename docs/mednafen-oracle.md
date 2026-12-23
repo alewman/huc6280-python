@@ -4,7 +4,8 @@
 Mednafen (GPL-2.0) is, with Mesen, one of the two PC Engine emulators the community calls
 accurate (Covell's page). It is **emulator tier**: a third vote where MAME and Mesen2 disagree, never
 a judge ([validation.md](validation.md)). It is **run as a closed box and its source is not read**
-(docs/restart.md); the only thing committed is the tracing patch, a GPL-2.0-or-later tool file.
+(docs/restart.md); nothing of Mednafen's is committed here (the tracing patch was, until
+2026-11-21; it is now a GPL-2.0-only tool file in emu-tools-gpl2, below).
 The replays were run on 2026-10-24, the directed cards on 2026-11-19.
 
 ## The recipe
