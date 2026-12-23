@@ -138,6 +138,7 @@ class HuC6280(
             irq_disable=self._irq_disable,
             **self._poll_fields(),
             polled_irq_lines=self._polled_lines,
+            opcode=self._opcode,
         )
 
     def restore_state(self, state: CPUState) -> None:
@@ -154,6 +155,7 @@ class HuC6280(
         self._poll_lines = self._lines
         self._polled_lines = state.polled_irq_lines
         self._irq_disable = state.irq_disable
+        self._opcode = state.opcode
         self._restore_poll(state)  # its _confirm sets _lines_at_access
 
 

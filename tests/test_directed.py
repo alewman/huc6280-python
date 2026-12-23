@@ -1060,6 +1060,50 @@ def test_0005_a_state_from_before_the_field_loads_as_the_poll_agreeing() -> None
         CPUState(polled_irq_lines=8)
 
 
+@pytest.mark.parametrize(
+    ("event", "after_the_store"),
+    [("nothing", 0x6100), ("line released", 0x6100), ("masked", 0x4005)],
+)
+def test_u26_only_masking_in_the_last_cycle_acts_at_once(event, after_the_store) -> None:
+    # Holds the core's behaviour, not a claim about the chip: nobody has measured it (U26).
+    # CLI; STA $2000; NOP with IRQ1 up; the event lands in the store's last cycle, its write.
+    machine = _scheduled(bytes([CLI, 0x8D, 0x00, 0x20, NOP, NOP]), IRQ1_ONLY, {})
+    original = machine.cpu.write_byte
+
+    def write(address: int, value: int) -> None:
+        if machine.cpu.opcode == 0x8D and event == "line released":
+            machine.cpu.set_irq_lines(False, False, False)
+        elif machine.cpu.opcode == 0x8D and event == "masked":
+            machine.cpu.irq_disable = 0x02
+        original(address, value)
+
+    machine.cpu.write_byte = write
+    assert _trail(machine, 3) == [0x4001, 0x4004, after_the_store]
+
+
+def test_the_state_holds_the_opcode_a_callback_sees_in_the_next_fetch() -> None:
+    from huc6280.state import CPUState
+
+    harness = _scheduled(bytes([NOP, NOP]), NONE, {})
+    harness.step()
+    state = harness.cpu.capture_state()
+    assert state.opcode == NOP and CPUState().opcode == 0
+    other = _scheduled(bytes([NOP, NOP]), NONE, {})
+    other.cpu.restore_state(state)
+    seen = []
+    original = other.cpu.read_byte
+    other.cpu.read_byte = lambda address: (seen.append(other.cpu.opcode), original(address))[1]
+    other.step()
+    assert seen[0] == NOP
+
+
+def test_a_halted_state_is_refused() -> None:
+    from huc6280.state import CPUState
+
+    with pytest.raises(ValueError, match="no halted state"):
+        CPUState(halted=True)
+
+
 def test_0005_brk_does_not_poll() -> None:
     # Item 4: BRK is the interrupt sequence (an entry is BRK with its opcode forced) and, like an
     # entry and as on the 6502 (the frame's rule), does not poll: an NMI latched during it waits

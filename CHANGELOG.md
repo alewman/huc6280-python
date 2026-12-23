@@ -9,6 +9,15 @@ git commit).
 
 ## Unreleased
 
+From a review (2026-12-23). No bus cycle changes:
+
+- **State format:** `CPUState.opcode` (default 0): `cpu.opcode` is promised to callbacks, and after
+  a restore the next fetch and an interrupt entry saw 0. A state from before the field loads; one
+  with it does not load into an older core.
+- `CPUState(halted=True)` raises `ValueError`; it was accepted and the next `step()` raised
+  `NotImplementedError`.
+- Recorded, not changed: a source masked at `$1402` in an instruction's last cycle (U26).
+
 The clean rewrite ([docs/restart.md](docs/restart.md)): the parts the provenance audit marked
 rewrite or unclear are replaced or re-established from closed-box runs and permissive sources; no
 GPL source was read and the replaced code was moved aside unread.
