@@ -65,9 +65,13 @@ class CPUState:
     #: and decides a vanished interrupt (C18). Added in issue 0005; None, the default, is how a
     #: state from before it loads.
     polled_irq_lines: int | None = None
+    #: The last instruction's opcode: what ``cpu.opcode`` reads until the next fetch returns, so
+    #: what a host's callback sees during that fetch and during an interrupt entry. 0, the
+    #: default, is how a state from before the field loads.
+    opcode: int = 0
 
     def __post_init__(self) -> None:
-        for name in ("a", "x", "y", "s", "p", "mpr_latch"):
+        for name in ("a", "x", "y", "s", "p", "mpr_latch", "opcode"):
             _require_int(name, getattr(self, name), 0xFF)
         _require_int("pc", self.pc, 0xFFFF)
         _require_int("irq_disable", self.irq_disable, 7)
@@ -89,6 +93,8 @@ class CPUState:
             "skipped_poll",
         ):
             _require_bool(name, getattr(self, name))
+        if self.halted:
+            raise ValueError("halted must be False: the HuC6280 has no halted state")
         for name in ("polled_i", "polled_maskable_interrupt", "polled_non_maskable_interrupt"):
             if getattr(self, name) is not None:
                 _require_bool(name, getattr(self, name))
